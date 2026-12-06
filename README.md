@@ -28,8 +28,10 @@ tener que recompilar la APK**:
 Campos de `ads.json`:
 
 - `enabled`: `true` para mostrar anuncios, `false` para apagarlos.
+- `alAbrir`: `true` para mostrarlo al abrir la app.
+- `antesDeReproducir`: `true` para mostrarlo antes de películas/series.
 - `imagen`: URL pública de la imagen (la de este repo por defecto).
-- `titulo` / `texto`: textos que aparecen sobre la imagen.
+- `titulo` / `texto`: textos opcionales sobre la imagen (vacío = no mostrar).
 - `enlace`: sitio que se abre con el botón "Ver más" (por defecto Telegram).
 - `segundos`: duración total del anuncio.
 - `saltarEn`: a los cuántos segundos se habilita "Saltar".

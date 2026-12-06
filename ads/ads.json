@@ -1,8 +1,10 @@
 {
   "enabled": true,
+  "alAbrir": false,
+  "antesDeReproducir": true,
   "imagen": "https://raw.githubusercontent.com/andymatt1/actualizaciones/main/ads/anuncio.jpg",
-  "titulo": "Nebulosa ModTV",
-  "texto": "Únete a nuestro Telegram: @NebulosaMod",
+  "titulo": "",
+  "texto": "",
   "enlace": "https://t.me/NebulosaMod",
   "segundos": 10,
   "saltarEn": 5,
