@@ -16,3 +16,32 @@ El actualizador original de la app está bloqueado; la app solo consulta
 
 La app compara la versión, descarga la APK, verifica el SHA-256 y abre el
 instalador de Android. Si el hash no coincide, no instala nada.
+
+## Anuncios (pre-roll en películas y series)
+
+Los anuncios se controlan desde la carpeta `ads/` de este repositorio, **sin
+tener que recompilar la APK**:
+
+- `ads/ads.json`: configuración del anuncio.
+- `ads/anuncio.jpg`: imagen que se muestra (1920x1080 recomendado).
+
+Campos de `ads.json`:
+
+- `enabled`: `true` para mostrar anuncios, `false` para apagarlos.
+- `imagen`: URL pública de la imagen (la de este repo por defecto).
+- `titulo` / `texto`: textos que aparecen sobre la imagen.
+- `enlace`: sitio que se abre con el botón "Ver más" (por defecto Telegram).
+- `segundos`: duración total del anuncio.
+- `saltarEn`: a los cuántos segundos se habilita "Saltar".
+- `intervaloMin`: minutos mínimos entre anuncios (evita spam).
+
+Para cambiar el anuncio desde GitHub: entra en `ads/`, abre `anuncio.jpg`,
+pulsa el lápiz/Upload files y sube la nueva imagen. Para cambiar textos o
+tiempos, edita `ads/ads.json`. Los usuarios Pro no ven anuncios.
+
+## Licencias Pro
+
+El archivo `licenses.json` (se crea con el script local) contiene los códigos
+de activación **hasheados**, atados al ID del dispositivo y firmados con RSA.
+La app solo incluye la clave pública, así que nadie puede generar códigos
+válidos copiando el APK.
