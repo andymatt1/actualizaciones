@@ -1,6 +1,6 @@
 {
   "enabled": true,
-  "alAbrir": false,
+  "alAbrir": true,
   "antesDeReproducir": true,
   "imagen": "https://raw.githubusercontent.com/andymatt1/actualizaciones/main/ads/anuncio.jpg",
   "titulo": "",
